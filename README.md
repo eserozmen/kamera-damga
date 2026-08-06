@@ -19,7 +19,7 @@ FFmpeg yoksa uygulama yine açılır; çıktı sessiz olabilir ve kodlama kalite
 ### GitHub'dan kurulum
 
 ```bash
-git clone https://github.com/<KULLANICI>/kamera-damga.git
+git clone https://github.com/eserozmen/kamera-damga.git
 cd kamera-damga
 ```
 
