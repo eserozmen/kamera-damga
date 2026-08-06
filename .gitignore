@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+_verify_out/
+*.mp4
+*.avi
+*.ts
+*.mkv
+_osd_compare.png
+_ui_shot.png
